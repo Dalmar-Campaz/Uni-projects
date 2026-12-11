@@ -13,7 +13,7 @@ const trabajos = [
   {
     n: "02",
     tipo: "proyecto",
-    estado: "proceso",
+    estado: "En proceso",
     titulo: "Proyecto final - Orven real state",
     desc: "Orven es un proyecto académico de frontend para explorar propiedades y representar un flujo básico de publicación y revisión de inmuebles.",
     tech: ["React", "TypeScript", "CSS"],
